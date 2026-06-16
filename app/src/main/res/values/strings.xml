@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">StudyForge</string>
+    <string name="home">Home</string>
+    <string name="flashcards">Flashcards</string>
+    <string name="quiz">Quiz</string>
+    <string name="progress">Progress</string>
+    <string name="library">Library</string>
+    <string name="study_flashcards">Study Flashcards</string>
+    <string name="take_quiz">Take Quiz</string>
+    <string name="exam_mode">Exam Mode</string>
+    <string name="my_library">My Library</string>
+    <string name="daily_goal">Daily Goal</string>
+    <string name="streak">Streak</string>
+    <string name="xp_progress">XP Progress</string>
+    <string name="recent_activity">Recent Activity</string>
+    <string name="import_pdf">Import PDF</string>
+    <string name="no_documents">No documents yet. Import a PDF to get started!</string>
+    <string name="again">Again</string>
+    <string name="hard">Hard</string>
+    <string name="easy">Easy</string>
+    <string name="next">Next</string>
+    <string name="finish">Finish</string>
+    <string name="correct">Correct!</string>
+    <string name="incorrect">Incorrect</string>
+    <string name="quiz_complete">Quiz Complete!</string>
+    <string name="score">Score</string>
+    <string name="accuracy">Accuracy</string>
+    <string name="total_cards">Total Cards</string>
+    <string name="weekly_activity">Weekly Activity</string>
+    <string name="topic_mastery">Topic Mastery</string>
+    <string name="streak_calendar">30-Day Streak</string>
+</resources>
